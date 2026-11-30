@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "ItQbxOXQ9QM=",
+  "success": true,
+  "projectFilePath": "D:\\EmployeeManagement\\EmployeeAPI\\EmployeeAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\1189s\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.12\\microsoft.aspnetcore.openapi.10.0.12.nupkg.sha512",
+    "C:\\Users\\1189s\\.nuget\\packages\\microsoft.openapi\\2.12.0\\microsoft.openapi.2.12.0.nupkg.sha512"
+  ],
+  "logs": []
+}
